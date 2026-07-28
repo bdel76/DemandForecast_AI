@@ -1,0 +1,96 @@
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# =========================
+# Virtual Environment
+# =========================
+
+.venv/
+venv/
+env/
+ENV/
+
+# =========================
+# Jupyter Notebook
+# =========================
+
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editors
+# =========================
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# =========================
+# Operating System
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Data Files
+# =========================
+
+# Raw and processed data are not stored in Git
+Data/Raw/*
+Data/Clean/*
+Data/Processed/*
+
+# Keep folder structure
+!Data/Raw/.gitkeep
+!Data/Clean/.gitkeep
+!Data/Processed/.gitkeep
+
+# =========================
+# Forecast Models & Outputs
+# =========================
+
+Forecasting/Models/*
+Forecasting/Forecast_Output/*
+
+# Keep folder structure
+!Forecasting/Models/.gitkeep
+!Forecasting/Forecast_Output/.gitkeep
+
+# =========================
+# Temporary Files
+# =========================
+
+*.log
+*.tmp
+*.temp
+
+# =========================
+# Environment Files
+# =========================
+
+.env
+.env.*
+
+# =========================
+# Python Build
+# =========================
+
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Test / Coverage
+# =========================
+
+.coverage
+.pytest_cache/
+htmlcov/
