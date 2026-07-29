@@ -77,7 +77,7 @@ Forecasting/Forecast_Output/*
 # =========================
 
 .env
-.env.*
+.env
 
 # =========================
 # Python Build
@@ -94,3 +94,6 @@ dist/
 .coverage
 .pytest_cache/
 htmlcov/
+.venv/
+__pycache__/
+*.py[cod]
