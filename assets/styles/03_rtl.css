@@ -1,0 +1,17 @@
+html[dir="rtl"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+html[dir="rtl"] .app-header,
+html[dir="rtl"] .app-body,
+html[dir="rtl"] .app-status-bar {
+    direction: rtl;
+}
+
+html[dir="rtl"] input,
+html[dir="rtl"] select,
+html[dir="rtl"] textarea {
+    direction: rtl;
+    text-align: right;
+}
